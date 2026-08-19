@@ -1,7 +1,7 @@
 from datetime import datetime
 from sqlalchemy import ForeignKey, Integer, DateTime
 from sqlalchemy.orm import Mapped, mapped_column, relationship
-from app.db.sessions import Base
+from app.db.session import Base
 
 
 class Watchlist(Base):
